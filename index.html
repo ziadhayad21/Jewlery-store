@@ -4,9 +4,16 @@
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <div class="top">FREE SHIPPING ACROSS EGYPT ON ORDERS OVER EGP 2,000 · CASH ON DELIVERY</div>
-<header><a class="logo" href="#/">AURELIA</a>
+<header>
+<button class="burger" id="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')"><span></span><span></span><span></span></button>
+<a class="logo" href="#/">AURELIA</a>
 <nav id="nav"><a href="#/shop">Shop</a><a href="#/shop/Rings">Rings</a><a href="#/shop/Necklaces">Necklaces</a><a href="#/shop/Bracelets">Bracelets</a><a href="#/shop/Earrings">Earrings</a><a href="#/track">Track order</a></nav>
-<div class="bag"><a href="#/account" id="acct">Account</a> &nbsp; <a href="#/cart">Bag (<span id="count">0</span>)</a></div></header>
+<div class="bag"><a href="#/account" id="acct" class="acct"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span id="acctt">Account</span></a><a href="#/cart" class="cartbtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 016 0"/></svg><span class="bagt">Bag</span><b id="count">0</b></a></div>
+</header>
+<div class="scrim" onclick="document.body.classList.remove('menu-open')"></div>
+<aside class="drawer"><div class="dh"><span class="logo2">AURELIA</span><button onclick="document.body.classList.remove('menu-open')" aria-label="Close">&times;</button></div>
+<div class="dl" onclick="document.body.classList.remove('menu-open')"><a href="#/shop">Shop all</a><a href="#/shop/Rings">Rings</a><a href="#/shop/Necklaces">Necklaces</a><a href="#/shop/Bracelets">Bracelets</a><a href="#/shop/Earrings">Earrings</a><a href="#/track">Track order</a></div>
+<div class="df" onclick="document.body.classList.remove('menu-open')"><a href="#/account">My account</a><a href="#/cart">My bag</a></div></aside>
 <main id="app"><div class="empty">Loading...</div></main>
 <footer><div>© 2026 Aurelia Jewelry · Demo store for a college project</div><a href="#/admin">Admin</a></footer>
 <div id="toast"></div>

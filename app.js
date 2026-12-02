@@ -22,7 +22,7 @@ async function loadProducts(){
 async function loadAuth(){
  const {data:{session}}=await sb.auth.getSession(); user=session?.user||null; profile=null;
  if(user){const {data}=await sb.from("profiles").select("*").eq("id",user.id).maybeSingle();profile=data}
- $("#acct").textContent=user?(profile?.name||"Account"):"Account";
+ $("#acctt").textContent=user?(profile?.name||"Account"):"Account";
 }
 
 function art(p){
