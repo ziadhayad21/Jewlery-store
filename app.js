@@ -49,7 +49,7 @@ function totals(){const sub=cart.reduce((a,l)=>a+(find(l.id)?.price||0)*l.qty,0)
 
 const views={};
 views.home=()=>`<div class="hero"><div><div class="eyebrow">NEW COLLECTION</div><h1>Timeless pieces,<br>made to be worn daily.</h1><p>Gold-plated and sterling silver jewelry, designed in Egypt.</p><a class="btn" href="#/shop">Shop the collection</a></div>
-<div class="pic"><img src="img/hero.jpg" alt="Aurelia jewelry"></div></div>
+</div>
 <section><h2>Shop by category</h2><div class="cats">${CATS.map(c=>`<a class="cat" href="#/shop/${c}"><img src="img/cat-${c.toLowerCase()}.jpg" alt="${c}" loading="lazy"><span>${c}</span></a>`).join("")}</div></section>
 <section style="background:#fff"><h2>Best sellers</h2><div class="grid">${products.filter(p=>p.best).slice(0,4).map(card).join("")}</div></section>
 <div class="perks"><div>14-DAY RETURNS</div><div>GIFT PACKAGING</div><div>CASH ON DELIVERY</div></div>`;
